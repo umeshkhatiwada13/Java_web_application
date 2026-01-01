@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Java App on Azure</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        :root {
+            --primary: #2563eb;
+            --secondary: #1e293b;
+            --background: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #0f172a;
+            --text-muted: #64748b;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #e2e8f0, #f8fafc);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-main);
+        }
+
+        .container {
+            background: var(--card-bg);
+            width: 100%;
+            max-width: 850px;
+            padding: 3rem;
+            border-radius: 14px;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+        }
+
+        header {
+            margin-bottom: 2rem;
+            border-left: 6px solid var(--primary);
+            padding-left: 1rem;
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            color: var(--secondary);
+        }
+
+        header p {
+            margin-top: 0.5rem;
+            color: var(--text-muted);
+            font-size: 1.05rem;
+        }
+
+        .content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .card {
+            background: #f1f5f9;
+            padding: 1.5rem;
+            border-radius: 12px;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+        }
+
+        .card h3 {
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .card p {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            line-height: 1.5;
+        }
+
+        footer {
+            margin-top: 2.5rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid #e2e8f0;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        footer span {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        footer a {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 2rem;
+            }
+
+            header h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+<div class="container">
+    <header>
+        <h1>Java Application on Azure</h1>
+        <p>Spring Boot • Java 17 • Azure App Service</p>
+    </header>
+
+    <section class="content">
+        <div class="card">
+            <h3>Spring Boot</h3>
+            <p>
+                Lightweight, production-ready Java framework with embedded
+                Tomcat and fast startup.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Azure App Service</h3>
+            <p>
+                Fully managed PaaS for hosting Java applications without
+                managing servers.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>CI/CD Ready</h3>
+            <p>
+                Easily integrate GitHub Actions or Azure DevOps pipelines
+                for continuous deployment.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Scalable</h3>
+            <p>
+                Scale vertically or horizontally with minimal configuration
+                as traffic grows.
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        <span>© 2026 Java Azure Demo</span>
+        <span>
+            Deployed by <strong>Umesh Khatiwada</strong>
+        </span>
+    </footer>
+</div>
+</body>
+</html>
